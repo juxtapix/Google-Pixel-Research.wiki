@@ -1,14 +1,13 @@
-# R&D Studio:<br>Feature, Smart, and Super Phones
-
+# Google Pixel Research
 Pedro Oliveira  
 pedro.itp(at)nyu.edu  
 [Office hours](https://itp.nyu.edu/help/office-hours/)   
-NYU ITP, Spring 2023  
-Thursday 3:20-5:50pm  
+NYU ITP, Spring 2024  
+Monday 3:20-5:50pm  
 
 ## Overview
 
-In this special format research opportunity, students will investigate techniques and frameworks to challenge the socioeconomics of planned obsolescence. We will research, design, develop, and contribute to research projects that rethink our strained relationship with smartphones and re-imagine the future of "old" devices.
+In this special format research opportunity, students will investigate techniques and frameworks to challenge the socioeconomics of planned obsolescence. We will research, design, develop, and contribute to projects under Pedro's Google Pixel research that rethink our strained relationship with smartphones and re-imagine the future of "old" devices.
 
 ## Format
 
@@ -18,7 +17,8 @@ Students will have the space inside and outside of the classroom to explore and 
 
 <br>
 
-## Meeting Patern
+## Meeting Pattern
+During the semester, our research cohort will be meeting on a bi-weekly basis (every other week).
 
 ## Requirements
 
