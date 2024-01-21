@@ -7,7 +7,7 @@ Monday 3:20-5:50pm
 
 ## Overview
 
-In this special format research opportunity, students will investigate techniques and frameworks to challenge the socioeconomics of planned obsolescence. We will research, design, develop, and contribute to projects under Pedro's Google Pixel research that rethink our strained relationship with smartphones and re-imagine the future of "old" devices.
+In this special format research opportunity, students will investigate techniques and frameworks to challenge the socioeconomics of planned obsolescence. We will research, design, develop, and contribute to projects under Pedro's Google Pixel Research that rethink our strained relationship with smartphones and re-imagine the future of "old" devices.
 
 ## Format
 
@@ -59,6 +59,9 @@ Plagiarism is presenting someone else’s work as though it were your own. More 
 
 **STATEMENT OF PRINCIPLE**  
 The core of the educational experience at the Tisch School of the Arts is the creation of original academic and artistic work by students for the critical review of faculty members. It is therefore of the utmost importance that students at all times provide their instructors with an accurate sense of their current abilities and knowledge in order to receive appropriate constructive criticism and advice. Any attempt to evade that essential, transparent transaction between instructor and student through plagiarism or cheating is educationally self-defeating and a grave violation of Tisch School of the Arts community standards. For all the details on plagiarism, please refer to page 10 of the Tisch School of the Arts, Policies and Procedures Handbook, which can be found online at: http://students.tisch.nyu.edu/page/home.html
+
+**CREDIT AND ATTRIBUTION**
+All graduate and undergraduate students participating in this research opportunity will be credit as "Research Assistant". While joining this research they understand and agree that they are contributing to an existing research in which the instructor is the "Principal Investigator / Author".
 
 **STATEMENT ON USE OF ELECTRONIC DEVICES**  
 Laptops will be an essential part of the course and may be used in class during workshops and for taking notes in lecture. Laptops must be closed during class discussions and student presentations. Phone use in class is strictly prohibited unless directly related to a presentation of your own work or if you are asked to do so as part of the curriculum. Please be respectful with each other.
