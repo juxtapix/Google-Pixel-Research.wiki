@@ -18,8 +18,9 @@ Students will have the space inside and outside of the classroom to explore and 
 <br>
 
 ## Meeting Pattern
+_Monday 3:20-5:50pm_
 During the semester, our research cohort will be meeting on a bi-weekly basis (every other week).   
-**Mondays 3:20-5:50pm**.
+
 
 ## Requirements
 
