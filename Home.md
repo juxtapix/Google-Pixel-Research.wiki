@@ -8,79 +8,17 @@ Thursday 3:20-5:50pm
 
 ## Overview
 
-In this special format studio class, students will investigate techniques and frameworks to challenge the socioeconomics of planned obsolescence. We will research, design, and develop projects that rethink our strained relationship with smartphones and re-imagine the future of "old" devices.
+In this special format research opportunity, students will investigate techniques and frameworks to challenge the socioeconomics of planned obsolescence. We will research, design, develop, and contribute to research projects that rethink our strained relationship with smartphones and re-imagine the future of "old" devices.
 
-This is a production-heavy, four-credit course, where students will contribute to original research, and develop projects that combine HCI, design, and critical theory.
+## Format
 
-## Studio Class Format
+Throughout the semester we will have mini-lectures, some demonstrations, and collaborative activities that will encourage you to experiment, question, observe, play, reframe, reflect, and be open.
 
-Traditionally found in schools of art, design and architecture, the studio-style class format presents a topic/design problem/project as a basis for the semester, which is explored in a hand-on learning environment. Throughout the semester we will have lectures, demonstrations, and collaborative activities that will encourage you to experiment, question, observe, play, reframe, reflect, and be open.
-
-Students will have the space inside and outside of the classroom to explore and incorporate research in the creative process
-
-**Teaching style & in-class Content**
-
-- **Lectures:** There will be occasional lectures that will be delivered in class that presents design content or concepts that are relevant for your projects as they develop.
-- **Workshops & Demos:** Many sessions will include technical demonstrations and/or creative workshops that will help challenge your creative process and aid in your project development.
-- **Pinups & critiques:** An important of the studio environment is the pin-up/critique. Assignments and projects are presented in a group setting so that students can learn from each other and provide their own constructive feedbacks.
+Students will have the space inside and outside of the classroom to explore and incorporate research in the creative process.
 
 <br>
 
-## Syllabus
-
-### #1: Introduction (01/26/23)
-- Goals and Requirements
-- Assignment: Critical Interface *Due: Week 3*
-
-### #2: Broken (02/02/23)
-- The Problem with smartphones
-- In-Class Workshop: DTMF & Light
-
-### #3: Pinup (02/09/23)
-- Pinup: Critical Interface
-- Assignment: Phone Add-on *Due: Week 6*
-
-### #4: Appropriating Tech (02/16/23)
-- Shanzhai, Gonkai, Hacking
-- In-Class Workshop: webUSB / HID / OTG
-
-### #5: Design Process (02/23/23)
-- The Future of smartphones
-- Research / Precedents / Process
-
-### #6: Pinup (03/02/23)
-- Pinup: Phone Add-on
-- Assignment: Monotask *Due: Week 9*
-
-### #7: Repair (03/09/23)
-- Right to Repair
-- Desobediencia Tecnologica, Gambiarra, Jugaad
-
-### -- Spring Break (03/16/23)
-
-### #8: Prototyping (03/23/23)
-- How to prototype
-- In-Class Workshop
-
-### #9: Presentation (03/30/23)
-- Presentation and Critique: Monotask
-- Assignment: Final Assignment *Due: Week 14*
-
-### #10:  (04/06/23)
-- Project milestone: Research and Concept Development
-
-### #11:  (04/13/23)
-- Project milestone: Proof of Concept
-
-### #12:  (04/20/23)
-- Project milestone: Playtest
-
-### #13:  (04/27/23)
-- Project milestone: Group Sessions
-
-### #14: Final (05/04/23)
-- Project milestone: Presentation and Final Critique
-
+## Meeting Patern
 
 ## Requirements
 
@@ -90,21 +28,16 @@ Prerequisites include an open mind, the drive to make, and Physical Computing.
 :warning: _Shop Safety is mandatory_ :warning:
 
 **ASSESSMENT**  
-Class Participation: **40%**  
-Assignments: **60%**    
+Participation: **20%** 
+Research & Development: **60%**  
+Documentation: **20%**    
 
 More than two absences will result in a failing grade. Arriving to two classes more than 15 minutes late counts as an absence. Please notify me as early as possible if you are unable to come to class. Assignments should be posted online 24h before the class.
 
 Please see ITP's statement on Pass/Fail which states that a "Pass" is equivalent to an "A" or a "B" while anything less would be considered a "Fail".
 
-**CONDUCT**  
-This class meets in-person every Thursday from 3:20pm to 5:50pm. Please be punctual and respectful. Assignment due dates are hard deadlines. Laptops must be closed while fellow classmates are presenting work. Please be respectful with each other.
-
 **PARTICIPATION**  
-This class will be highly participatory. You are expected to contribute to discussions, give feedback to your peers, and otherwise fully participate in class.
-
-**TEACHING STYLE**  
-Classes will be a mixture of in-person synchronous lectures, workshops, pinups, discussions, hands-on demos, and asynchronous tutorials/materials.
+This opportunity will be highly participatory. You are expected to contribute to discussions, give feedback to your peers, and otherwise fully participate in the meetings.
 
 **TERMINOLOGY**   
 The field of Electronics, Electrical Engineering, and Technology in general, has traditionally presented outdated, archaic, problematic, ableist, and racist language. This class will make use of inclusive and gender-neutral terminology. [Suggestions/Alternatives](https://github.com/juxtapix/Google-Pixel-Research/wiki/Terminology)
