@@ -60,7 +60,7 @@ Plagiarism is presenting someone else’s work as though it were your own. More 
 **STATEMENT OF PRINCIPLE**  
 The core of the educational experience at the Tisch School of the Arts is the creation of original academic and artistic work by students for the critical review of faculty members. It is therefore of the utmost importance that students at all times provide their instructors with an accurate sense of their current abilities and knowledge in order to receive appropriate constructive criticism and advice. Any attempt to evade that essential, transparent transaction between instructor and student through plagiarism or cheating is educationally self-defeating and a grave violation of Tisch School of the Arts community standards. For all the details on plagiarism, please refer to page 10 of the Tisch School of the Arts, Policies and Procedures Handbook, which can be found online at: http://students.tisch.nyu.edu/page/home.html
 
-**CREDIT AND ATTRIBUTION**
+**CREDIT AND ATTRIBUTION**   
 All graduate and undergraduate students participating in this research opportunity will be credit as "Research Assistant". While joining this research they understand and agree that they are contributing to an existing research in which the instructor is the "Principal Investigator / Author".
 
 **STATEMENT ON USE OF ELECTRONIC DEVICES**  
