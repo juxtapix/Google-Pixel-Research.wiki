@@ -29,10 +29,10 @@ Prerequisites include an open mind, the drive to make, and Physical Computing.
 
 :warning: _Shop Safety is mandatory_ :warning:
 
-**ASSESSMENT**  
-Participation: **20%** 
-Research & Development: **60%**  
-Documentation: **20%**    
+**ASSESSMENT**   
+Participation: **20%**   
+Research & Development: **60%**    
+Documentation: **20%**     
 
 More than two absences will result in a failing grade. Arriving to two classes more than 15 minutes late counts as an absence. Please notify me as early as possible if you are unable to come to class. Assignments should be posted online 24h before the class.
 
